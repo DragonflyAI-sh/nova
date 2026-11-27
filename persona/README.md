@@ -5,7 +5,7 @@ on port 8792, with her own threads, state and ChatGPT sign-in.
 
 | File | What it sets |
 | --- | --- |
-| `persona.json` | Name, owner, time zone, port 8792, browser theme colors |
+| `persona.json` | Id `nova` (credentials are `/etc/credstore/nova.*`), name, owner, time zone, port 8792, browser theme colors, Discord channel `1575982468467531787` |
 | `personality.md` | The first lines of every system prompt: identity and voice |
 | `avatar.png` | Logo, favicon and reply icon (a dawn star) |
 | `theme.css` | The warm dawn palette over the base tokens |

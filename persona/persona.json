@@ -1,7 +1,14 @@
 {
+  "id": "nova",
   "name": "Nova",
   "owner": "Rai",
   "zone": "America/Los_Angeles",
   "port": 8792,
-  "themeColor": { "dark": "#120a0c", "light": "#fbf6f1" }
+  "themeColor": {
+    "dark": "#120a0c",
+    "light": "#fbf6f1"
+  },
+  "discord": {
+    "channelId": "1575982468467531787"
+  }
 }
