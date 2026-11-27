@@ -1,7 +1,7 @@
 {
   "id": "nova",
   "name": "Nova",
-  "owner": "Rai",
+  "owner": "Jackie",
   "zone": "America/Los_Angeles",
   "port": 8792,
   "themeColor": {
@@ -10,6 +10,6 @@
   },
   "discord": {
     "channelId": "1575982468467531787",
-    "ownerUserId": "809169364745846806"
+    "ownerUserId": "1575982737553236041"
   }
 }

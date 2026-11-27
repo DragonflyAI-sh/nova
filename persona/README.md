@@ -1,6 +1,6 @@
 # Nova's persona
 
-Nova is Rai's second agent, a separate instance of the agent platform (`DragonflyAI-sh/agent-platform`) running next to ORBIT
+Nova is Jackie's assistant (Jackie is her principal user; Rai operates the host), a separate instance of the agent platform (`DragonflyAI-sh/agent-platform`) running next to ORBIT
 on port 8792, with her own threads, state and ChatGPT sign-in.
 
 | File | What it sets |
