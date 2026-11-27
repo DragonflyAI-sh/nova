@@ -1,0 +1,7 @@
+{
+  "name": "Nova",
+  "owner": "Rai",
+  "zone": "America/Los_Angeles",
+  "port": 8792,
+  "themeColor": { "dark": "#120a0c", "light": "#fbf6f1" }
+}

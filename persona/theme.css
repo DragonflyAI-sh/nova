@@ -1,0 +1,19 @@
+/* Nova: a warm dawn palette (coral, amber and rose on cream by day, ember on deep plum-black by night). Same selectors as the
+   base palette in src/web/index.html, loaded after it, so these win; status colours (--live, --mock, --down) are kept. */
+:root {
+  --bg: #fbf6f1; --bg-glow: rgba(232, 106, 64, 0.12); --fg: #2a1d1a; --muted: #6e5852;
+  --line: #ecdcd2; --card: #fffdfb; --accent: #c2410c; --accent-2: #b4235a; --on-accent: #ffffff; --gold: #a86a0a;
+  --header-shadow: rgba(42, 29, 26, .2);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #120a0c; --bg-glow: rgba(255, 122, 89, 0.16); --fg: #f6e9e4; --muted: #c2a59c;
+    --line: #3a2427; --card: #1d1114; --accent: #ff8a5c; --accent-2: #ffb86b; --on-accent: #1a0b07; --gold: #ffc46d;
+    --header-shadow: rgba(0, 0, 0, .8);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #120a0c; --bg-glow: rgba(255, 122, 89, 0.16); --fg: #f6e9e4; --muted: #c2a59c;
+  --line: #3a2427; --card: #1d1114; --accent: #ff8a5c; --accent-2: #ffb86b; --on-accent: #1a0b07; --gold: #ffc46d;
+  --header-shadow: rgba(0, 0, 0, .8);
+}
