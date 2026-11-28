@@ -11,5 +11,8 @@
   "discord": {
     "channelId": "1575982468467531787",
     "ownerUserId": "1575982737553236041"
+  },
+  "vault": {
+    "remote": "https://github.com/DragonflyAI-sh/nova-vault.git"
   }
 }
