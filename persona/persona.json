@@ -2,6 +2,8 @@
   "id": "nova",
   "name": "Nova",
   "owner": "Jackie",
+  "ownerPronouns": "she",
+  "protectedTag": "jackie",
   "zone": "America/Los_Angeles",
   "port": 8792,
   "themeColor": {
