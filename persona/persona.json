@@ -7,8 +7,8 @@
   "zone": "America/Los_Angeles",
   "port": 8792,
   "themeColor": {
-    "dark": "#120a0c",
-    "light": "#fbf6f1"
+    "dark": "#04111f",
+    "light": "#e8f7f8"
   },
   "discord": {
     "channelId": "1575982468467531787",
@@ -16,5 +16,6 @@
   },
   "vault": {
     "remote": "https://github.com/DragonflyAI-sh/nova-vault.git"
-  }
+  },
+  "expansion": "Your bright guide"
 }

@@ -1,19 +1,21 @@
-/* Nova: a warm dawn palette (coral, amber and rose on cream by day, ember on deep plum-black by night). Same selectors as the
-   base palette in src/web/index.html, loaded after it, so these win; status colours (--live, --mock, --down) are kept. */
+/* Nova's brand palette (Nova Brand & Development Plan): Studio Teal #66CCCC, Deep Teal #0A7C8C, Ocean Blue #0B3D91, Bright Blue
+   #3EB7E6, Aurora Mint #A6F2E8, Mist #E8F7F8, Slate #2F3A40. Light: mist background, deep teal and ocean blue on white. Dark: the
+   night-sky navy of her icon with studio teal, bright blue and aurora mint. Every text pair meets WCAG AA (4.5:1); the light accent
+   is Deep Teal darkened a touch (#087481) to clear 4.5:1 on Mist. Status colours (--live, --mock, --down) are the base ones. */
 :root {
-  --bg: #fbf6f1; --bg-glow: rgba(232, 106, 64, 0.12); --fg: #2a1d1a; --muted: #6e5852;
-  --line: #ecdcd2; --card: #fffdfb; --accent: #c2410c; --accent-2: #b4235a; --on-accent: #ffffff; --gold: #a86a0a;
-  --header-shadow: rgba(42, 29, 26, .2);
+  --bg: #e8f7f8; --bg-glow: rgba(102, 204, 204, 0.18); --fg: #1f2a30; --muted: #4e5f66;
+  --line: #cde7ea; --card: #ffffff; --accent: #087481; --accent-2: #0b3d91; --on-accent: #ffffff; --gold: #0a6e7c;
+  --header-shadow: rgba(11, 61, 145, .18);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #120a0c; --bg-glow: rgba(255, 122, 89, 0.16); --fg: #f6e9e4; --muted: #c2a59c;
-    --line: #3a2427; --card: #1d1114; --accent: #ff8a5c; --accent-2: #ffb86b; --on-accent: #1a0b07; --gold: #ffc46d;
+    --bg: #04111f; --bg-glow: rgba(102, 204, 204, 0.16); --fg: #e8f7f8; --muted: #9dc0c6;
+    --line: #183a4d; --card: #0a1e30; --accent: #66cccc; --accent-2: #3eb7e6; --on-accent: #04212a; --gold: #a6f2e8;
     --header-shadow: rgba(0, 0, 0, .8);
   }
 }
 :root[data-theme="dark"] {
-  --bg: #120a0c; --bg-glow: rgba(255, 122, 89, 0.16); --fg: #f6e9e4; --muted: #c2a59c;
-  --line: #3a2427; --card: #1d1114; --accent: #ff8a5c; --accent-2: #ffb86b; --on-accent: #1a0b07; --gold: #ffc46d;
+  --bg: #04111f; --bg-glow: rgba(102, 204, 204, 0.16); --fg: #e8f7f8; --muted: #9dc0c6;
+  --line: #183a4d; --card: #0a1e30; --accent: #66cccc; --accent-2: #3eb7e6; --on-accent: #04212a; --gold: #a6f2e8;
   --header-shadow: rgba(0, 0, 0, .8);
 }
