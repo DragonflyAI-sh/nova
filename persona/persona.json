@@ -16,7 +16,7 @@
     "ownerUserId": "1575982737553236041"
   },
   "vault": {
-    "remote": "https://github.com/DragonflyAI-sh/nova-vault.git"
+    "remote": "https://github.com/phairow/nova-vault.git"
   },
   "expansion": "Your bright guide"
 }
