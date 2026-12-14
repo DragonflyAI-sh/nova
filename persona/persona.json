@@ -13,7 +13,8 @@
   },
   "discord": {
     "channelId": "1575982468467531787",
-    "ownerUserId": "1575982737553236041"
+    "ownerUserId": "1575982737553236041",
+    "photos": true
   },
   "vault": {
     "remote": "https://github.com/phairow/nova-vault.git"
